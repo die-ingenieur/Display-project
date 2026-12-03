@@ -51,7 +51,7 @@ This is where i saw if the code worked or not and see any errors (spoiler there 
 **2h**
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/ad9bdf15f81cc00b290dc551927aefe5c688d8c81f284e5db4630e2f501a4223.png)
-Very quick pcb making as it was pretty simple,
+Very quick pcb making as it was pretty simple, 
 The time was from: finding the right parts to use , and routing , placing them
 + i added a few custom images like a gaming console and a multiway arrow pointing at each button
 

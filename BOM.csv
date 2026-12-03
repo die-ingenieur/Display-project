@@ -2,6 +2,6 @@ Item,Qty,Supplier,Cost/item,Total Cost,link
 ESP32 RP2040,1,amazon,$10.00,$10.00,https://www.amazon.com/dp/B09NNVNW7M?plpRedirect=mhFallback&ref=clp_hp_h_pc
 button,1,amazon,$0.01,$0.01,https://www.amazon.co.uk/6x6x4-3mm-Momentary-Tactile-Switch-Mounted/dp/B00TXNKFYQ?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A26Q0OBH283CLI
 pcb,1,PCBWAY,$9.04,$9.04,https://www.pcbway.com/QuickOrderOnline.aspx
-OLED,1,amazon,$3.47,$3.47,"https://www.amazon.com/cart/smart-wagon?newItems=729468cc-fd5a-4f72-890f-a417fb3b0da0,1&ref_=sw_refresh"
+OLED,1,alliexpress,$1.46,$1.46,https://www.aliexpress.com/item/1005006402908282.html?pdp_ext_f=%7B%22order%22%3A%225188%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D
 lithium ion battery,1,amazon,$10.00,$10.00,https://www.amazon.co.uk/Lithium-Rechargeable-Replacement-Instrument-Accessory/dp/B0CRPFSD11?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A2AWKXLPBSHN7V
 Estimated total shipping,1,,,$0.00,

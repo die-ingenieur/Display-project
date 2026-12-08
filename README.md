@@ -9,6 +9,8 @@ This design incorporates 4 buttons which you can use to control movement and sel
 Because when i get bored, it would be nice for a toy to play on.
 <img width="238" height="281" alt="image" src="https://github.com/user-attachments/assets/188bed7d-024c-4c56-8c35-4c3ffca3bed1" />
 
+## what you need:
+
 ## how to make
 1. first order (or make) the pcb using the gerber files and schematics
 2. solder components to their corresponding holes

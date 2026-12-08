@@ -1,4 +1,5 @@
-<img width="610" height="551" alt="image" src="https://github.com/user-attachments/assets/26a0d1c4-2eeb-4702-9534-ccebf80aa852" />
+<img width="602" height="451" alt="Screenshot 2026-12-08 00 27 45" src="https://github.com/user-attachments/assets/1cfec933-49da-4c69-9309-39b4015694d0" />
+
 
 # mini-gamer conole
 This is designed to be a mini game console you can easily carry around with and play two one of snake or flappy bird :).

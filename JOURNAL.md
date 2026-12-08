@@ -42,12 +42,13 @@ The 1h 51min :
 
 ![Screenshot 2026-11-02 01.49.37](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/339e02f3288a1fdec332e96a698f156bc9a20632c803f8148aaa5e8f75a2e8a9.png)
 ![Screenshot 2026-11-02 02.31.05](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/05dc5f8a9304583e6d412a3c396cdde41a90ad8cc6e48d931cbc0a0a28da4eaf.png)
+
 This was simulation mapping and creation and testing
 This is where i saw if the code worked or not and see any errors (spoiler there were many... many)
 
 ![Screenshot 2026-10-31 22.38.27](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/c7c9e561dfafbcb05d6f7759b67c08f6e79cd648927061b89e1c00f46bec8917.png)
 ![Screenshot 2026-11-01 16.25.10](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/3396aea7baab84b6a29719da37b95628bf00bc0bf8ebdbeb13f778b8009fa9b9.png)
-+ i had to change a few variables to make the games more fun where I  also decided to add a delay screen before the game starts and changing gravity etc. It was just test playing
++ i had to change a few variables like gravity to avoid the bird plummeting to the ground in 2 seconds to make the games more fun where I also decided to add a delay screen before each of the games starts because going right into the game caused players to have much less time to react . It was just test playing.
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/3d2619b25c50d2470dd2ee8c0a82fae9aa6516ee7f8274a92dab875e7c433abd.png)
 

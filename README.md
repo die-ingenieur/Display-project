@@ -1,4 +1,5 @@
-<img width="602" height="451" alt="Screenshot 2026-12-08 00 27 45" src="https://github.com/user-attachments/assets/1cfec933-49da-4c69-9309-39b4015694d0" />
+<img width="420" height="248" alt="Screenshot 2026-12-08 00 33 27" src="https://github.com/user-attachments/assets/e4509681-a354-4a75-9efe-4f7d99dc0262" />
+
 
 
 # mini-gamer conole

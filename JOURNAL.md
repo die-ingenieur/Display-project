@@ -29,9 +29,13 @@ Coding:
 ![Screenshot 2026-10-31 22.28.37](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/0b0847730c840f7bc6ce8239863b339d454505911094ce595c4c74d46a244945.png)
 
 I have already used hackatime for some of these hours(i haven't included them here), but i may as well talk about what i did:
-Code wise i completed both by snake and flappy bird game and you can access both from the start.
+Code wise i completed both by snake and flappy bird game and you can access both from the start menu.
 I didn't know what to do in some parts so i did have some help with the coding.
 For example some of the collision detection.
+what exactly i did to justify the hackatime:
+i created the code from scratch while not knowing coding too much. i made a flappy bird system which allows you to control a bird in the y axis, moving random pillars and game over+score.
+
+for my snake system i created x and y movement, apple collection, length increase, etc
 
 *sorry if the code is over explained at some parts as i used it to help me learn.
 The 1h 51min :

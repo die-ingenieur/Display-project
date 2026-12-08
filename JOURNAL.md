@@ -92,4 +92,4 @@ From this :
 
 into this
 
-![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/31a1fca65c3f951f68b33cc5becd4dbf4c8b46326083634e7d3fa0f369f
+<img width="420" height="248" alt="image" src="https://github.com/user-attachments/assets/ccd947cb-b9a4-49ce-a3f0-eacc370e713b" />

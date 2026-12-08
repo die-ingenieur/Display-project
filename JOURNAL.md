@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 4 | Tier 1 | 4.85h | 3 |
+| Week 4 | Tier 1 | 5.25h | 3 |
 
 ## Contents
 
@@ -65,7 +65,7 @@ The time was from: finding the right parts to use , and routing , placing them
 
 ### 2026-12-07: ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/f05321f5b7b66d44371cc91e7a1c6ce0b6f41fd3964c5c9040d6187042d40d61.png)
 
-**1h**
+**1.4h**
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/f05321f5b7b66d44371cc91e7a1c6ce0b6f41fd3964c5c9040d6187042d40d61.png)
 
@@ -78,3 +78,9 @@ Problems i had were:
 - had to mess with tolerance , simplification settings , etc attempting to gain the best resolution image retain. the most data
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/b068d16ee91c1fb508fbe59371a24fc047a9345d18a1804c4459b10dbd338ca1.png)
+
+the extra 24 minutes come from my attempt at rendering the pcb: 
+-added a background
+-totally naturally sitting atop a table
+-light
+![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/31a1fca65c3f951f68b33cc5becd4dbf4c8b46326083634e7d3fa0f369f9f8e6.png)

@@ -68,19 +68,28 @@ The time was from: finding the right parts to use , and routing , placing them
 **1.4h**
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/f05321f5b7b66d44371cc91e7a1c6ce0b6f41fd3964c5c9040d6187042d40d61.png)
-
-In this session, i did some fix up work . I align the buttons so they're parallel to each other :
+## what i did:
+In this session, i did some fix up work . I align the buttons in the pcb schematic so they're parallel to each other (they were a bit crooked before) :
 In doing this i had to redo some routing and redo the copper regions.
 
 I added a bunch of new art like games like minecraft. mario, etc, added flappy bird and snake art:
-Problems i had were:
+##Problems i had were:
 - accidently placed the first art on the bottom layer and not the silkscreen layer so i had to re-change the copper region
 - had to mess with tolerance , simplification settings , etc attempting to gain the best resolution image retain. the most data
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/b068d16ee91c1fb508fbe59371a24fc047a9345d18a1804c4459b10dbd338ca1.png)
 
-the extra 24 minutes come from my attempt at rendering the pcb: 
+##the extra 24 minutes come from my attempt at rendering the pcb: 
 -added a background
 -totally naturally sitting atop a table
 -light
-![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/31a1fca65c3f951f68b33cc5becd4dbf4c8b46326083634e7d3fa0f369f9f8e6.png)
+adding and adjusting so they fit into place on the board  the rest of the 3d components like the microcontroller, the buttons, the oled :)
+![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/f371ba678afa6b663fb77755f90e95fd47e82b4c76af6c15d63464e065472e51.png)
+
+## My rendering
+From this : 
+![Screenshot 2026-12-08 00.27.45](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/75971d17f0d4e9f4d9976554937ba842f4a558a80ad0e32773a54773789a69bc.png)
+
+into this
+
+![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/31a1fca65c3f951f68b33cc5becd4dbf4c8b46326083634e7d3fa0f369f

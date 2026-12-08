@@ -12,7 +12,7 @@ Because when i get bored, it would be nice for a toy to play on.
 
 ## what you need:
 
-ESP32 RP2040 x 1
+ESP32-S3 Zero x 1
 push to make button x 4
 pcb x 1- to be ordered manually through gerber files
 OLED x 1 64x128

@@ -42,13 +42,12 @@ The 1h 51min :
 
 ![Screenshot 2026-11-02 01.49.37](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/339e02f3288a1fdec332e96a698f156bc9a20632c803f8148aaa5e8f75a2e8a9.png)
 ![Screenshot 2026-11-02 02.31.05](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/05dc5f8a9304583e6d412a3c396cdde41a90ad8cc6e48d931cbc0a0a28da4eaf.png)
-
 This was simulation mapping and creation and testing
 This is where i saw if the code worked or not and see any errors (spoiler there were many... many)
 
 ![Screenshot 2026-10-31 22.38.27](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/c7c9e561dfafbcb05d6f7759b67c08f6e79cd648927061b89e1c00f46bec8917.png)
 ![Screenshot 2026-11-01 16.25.10](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/3396aea7baab84b6a29719da37b95628bf00bc0bf8ebdbeb13f778b8009fa9b9.png)
-+ i had to change a few variables like gravity to avoid the bird plummeting to the ground in 2 seconds to make the games more fun where I also decided to add a delay screen before each of the games starts because going right into the game caused players to have much less time to react . It was just test playing.
++ i had to change a few variables to make the games more fun where I  also decided to add a delay screen before the game starts and changing gravity etc. It was just test playing
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/3d2619b25c50d2470dd2ee8c0a82fae9aa6516ee7f8274a92dab875e7c433abd.png)
 
@@ -69,28 +68,19 @@ The time was from: finding the right parts to use , and routing , placing them
 **1.4h**
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/f05321f5b7b66d44371cc91e7a1c6ce0b6f41fd3964c5c9040d6187042d40d61.png)
-## what i did:
-In this session, i did some fix up work . I align the buttons in the pcb schematic so they're parallel to each other (they were a bit crooked before) :
+
+In this session, i did some fix up work . I align the buttons so they're parallel to each other :
 In doing this i had to redo some routing and redo the copper regions.
 
 I added a bunch of new art like games like minecraft. mario, etc, added flappy bird and snake art:
-##Problems i had were:
+Problems i had were:
 - accidently placed the first art on the bottom layer and not the silkscreen layer so i had to re-change the copper region
 - had to mess with tolerance , simplification settings , etc attempting to gain the best resolution image retain. the most data
 
 ![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/b068d16ee91c1fb508fbe59371a24fc047a9345d18a1804c4459b10dbd338ca1.png)
 
-##the extra 24 minutes come from my attempt at rendering the pcb: 
+the extra 24 minutes come from my attempt at rendering the pcb: 
 -added a background
 -totally naturally sitting atop a table
 -light
-adding and adjusting so they fit into place on the board  the rest of the 3d components like the microcontroller, the buttons, the oled :)
-![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/f371ba678afa6b663fb77755f90e95fd47e82b4c76af6c15d63464e065472e51.png)
-
-## My rendering
-From this : 
-![Screenshot 2026-12-08 00.27.45](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/75971d17f0d4e9f4d9976554937ba842f4a558a80ad0e32773a54773789a69bc.png)
-
-into this
-
-<img width="420" height="248" alt="image" src="https://github.com/user-attachments/assets/ccd947cb-b9a4-49ce-a3f0-eacc370e713b" />
+![image](https://halflife.hackclub-assets.com/sessions/427hODD7h4ylsfNe58I5XNpn8qGPPHsr/31a1fca65c3f951f68b33cc5becd4dbf4c8b46326083634e7d3fa0f369f9f8e6.png)

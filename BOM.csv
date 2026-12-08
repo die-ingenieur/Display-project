@@ -1,5 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-ESP32 RP2040,1,amazon,$10.00,$10.00,https://www.amazon.com/dp/B09NNVNW7M?plpRedirect=mhFallback&ref=clp_hp_h_pc
+Xiao ESP32 RP2040,1,alliepress,$8.05,$8.05,https://www.aliexpress.com/item/1005004459618789.html?aem_p4p_detail=202612080735452722263955628750000268991&pdp_ext_f=%7B%22order%22%3A%221350%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&search_p4p_id=202612080735452722263955628750000268991_1
 button,1,amazon,$0.01,$0.01,https://www.amazon.co.uk/6x6x4-3mm-Momentary-Tactile-Switch-Mounted/dp/B00TXNKFYQ?source=ps-sl-shoppingads-lpcontext&psc=1&smid=A26Q0OBH283CLI
 pcb,1,PCBWAY,$9.04,$9.04,https://www.pcbway.com/QuickOrderOnline.aspx
 OLED,1,alliexpress,$1.46,$1.46,https://www.aliexpress.com/item/1005006402908282.html?pdp_ext_f=%7B%22order%22%3A%225188%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D

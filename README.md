@@ -6,8 +6,9 @@
 This is designed to be a mini game console you can easily carry around with and play two one of snake or flappy bird :).
 This design incorporates 4 buttons which you can use to control movement and selection acting as left, up , right , down., wasd.
 
-## Why's i make this?
+## Why'd I make this?
 Because when i get bored, it would be nice for a toy to play on.
+
 <img width="238" height="281" alt="image" src="https://github.com/user-attachments/assets/188bed7d-024c-4c56-8c35-4c3ffca3bed1" />
 
 ## what you need:
